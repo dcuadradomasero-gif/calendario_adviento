@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Calendario de Adviento digital personalizado" />
+  <title>24 dias para ti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <header class="hero" aria-labelledby="main-title">
+    <p class="hero-kicker">Calendario de Adviento 2026</p>
+    <h1 id="main-title">24 dias para ti</h1>
+    <p class="hero-subtitle" id="romantic-subtitle">
+      Durante diciembre, una sorpresa diaria para recordarte lo especial que eres.
+    </p>
+
+    <div class="hero-moment" role="status" aria-live="polite">
+      <div class="countdown-mark">
+        <span id="countdown-value">-</span>
+      </div>
+      <p id="daily-phrase" class="daily-mantra">-</p>
+      <div class="progress-story">
+        <p id="progress-text">Has descubierto 0 de 24 sorpresas</p>
+        <div class="progress-track" aria-hidden="true">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <section id="music-panel" class="music-panel" aria-label="Reproductor de musica">
+      <div id="spotify-player" class="spotify-player hidden"></div>
+      <div id="local-player" class="local-player">
+        <button id="music-prev" class="player-icon-button" type="button" aria-label="Cancion anterior">Anterior</button>
+        <button id="music-play" class="player-icon-button" type="button" aria-label="Reproducir o pausar">Reproducir</button>
+        <button id="music-next" class="player-icon-button" type="button" aria-label="Cancion siguiente">Siguiente</button>
+        <label class="volume-control" for="music-volume">
+          Volumen
+          <input id="music-volume" type="range" min="0" max="1" step="0.05" value="0.42" />
+        </label>
+      </div>
+    </section>
+
+    <section id="preview-panel" class="preview-panel hidden" aria-labelledby="preview-title">
+      <div>
+        <h2 id="preview-title">Modo de previsualizacion</h2>
+        <p class="microcopy">No afecta al modo real. Simula los dias desbloqueados.</p>
+      </div>
+      <label class="preview-control" for="preview-day">
+        Dia desbloqueado
+        <input id="preview-day" type="range" min="0" max="24" value="24" />
+        <output id="preview-day-output">24</output>
+      </label>
+      <button id="preview-reset" class="btn btn-soft" type="button">Restablecer progreso</button>
+    </section>
+  </header>
+
+  <main class="main-content" id="calendar-root">
+    <section aria-labelledby="calendar-title">
+      <div class="section-head">
+        <h2 id="calendar-title">Tu calendario</h2>
+        <p id="unlock-status" class="microcopy"></p>
+      </div>
+      <div id="calendar-grid" class="calendar-grid" role="list" aria-label="Sorpresas de diciembre del 1 al 23"></div>
+      <div id="final-day-slot" class="final-day-slot"></div>
+    </section>
+  </main>
+
+  <div id="surprise-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-day" aria-describedby="modal-content" tabindex="-1">
+    <div class="modal-overlay" data-close-modal="true"></div>
+    <section class="modal-panel" role="document">
+      <header class="modal-header">
+        <div>
+          <p id="modal-day" class="modal-day-label"></p>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Cerrar sorpresa">Cerrar</button>
+      </header>
+      <div id="modal-content" class="modal-content"></div>
+    </section>
+  </div>
+
+  <audio id="ambient-audio" preload="auto" src=""></audio>
+
+  <script src="js/calendar.js"></script>
+  <script src="js/surprises.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
