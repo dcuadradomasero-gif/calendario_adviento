@@ -1,4 +1,4 @@
-# Calendario de Adviento
+﻿# Calendario de Adviento
 
 ## Ejecutar
 
@@ -76,7 +76,7 @@ spotifyUrl: "https://open.spotify.com/playlist/ID_ALFANUMERICO"
 
 El reproductor se genera automáticamente en modo embed. La playlist puede ser pública o compartida. Spotify requiere la aplicación o sesión iniciada solo para algunas funciones avanzadas, pero el reproductor puede reproducir una vista previa según sus propias reglas.
 
-El listado se reproduce desde Spotify y ofrece sus propios controles visibles dentro del recuadro. El reproductor muestra la canción o el contenido que está sonando y permite usar los controles nativos de Spotify. Desde JavaScript no se puede leer el tema actual de forma fiable ni activar su siguiente canción dentro del iframe; para saltar de forma externa, usa “Abrir en Spotify” o los controles del propio reproductor.
+El listado se reproduce desde Spotify y ofrece sus propios controles visibles dentro del recuadro. El reproductor muestra la canción o el contenido que está sonando y permite usar los controles nativos de Spotify. Desde JavaScript no se puede leer el tema actual de forma fiable ni activar su siguiente canción dentro del iframe; para saltar de forma externa, usa "Abrir en Spotify" o los controles del propio reproductor.
 
 Si Spotify no aparece, comprueba que el enlace sea público y que contenga `playlist`, `album` o `track`.
 
@@ -117,3 +117,5 @@ La previsualizacion solo aparece con ese parametro. Al abrir `index.html` normal
 
 Las frases estan centralizadas en `DATE_PHRASES`, dentro de `js/calendar.js`.
 Hay una frase distinta para cada fecha desde el 29 de noviembre hasta el 24 de diciembre de 2026.
+
+

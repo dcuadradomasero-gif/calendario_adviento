@@ -1,4 +1,4 @@
-(function () {
+﻿(function () {
   "use strict";
 
   const calendarApi = window.AdventCalendar;
@@ -1094,3 +1094,4 @@
     return escapeHtml(value);
   }
 })();
+

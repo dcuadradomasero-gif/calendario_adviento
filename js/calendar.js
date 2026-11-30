@@ -3,13 +3,13 @@
 
   // Configuracion central: cambia aqui el anio y opciones globales.
   const ADVENT_CONFIG = {
-    // Usa automÃ¡ticamente el aÃ±o actual para que el calendario funcione cada diciembre.
+    // Usa automáticamente el año actual para que el calendario funcione cada diciembre.
     year: new Date().getFullYear(),
     monthIndex: 11,
     totalDays: 24,
     adminMode: false,
     adminUnlockDay: 24,
-    // [PERSONALIZAR] AÃ±ade tu collage aqui, por ejemplo: assets/images/advent-collage.jpg
+    // [PERSONALIZAR] Añade tu collage aqui, por ejemplo: assets/images/advent-collage.jpg
     mosaicImage: "",
     // [PERSONALIZAR] 24 fotos locales, una por dia. El dia 24 puede sustituirse cuando indiques la foto final.
     dayImages: [
@@ -103,36 +103,36 @@
 
   const DATE_PHRASES = {
     "11-29": "La cuenta atras ya tiene nombre, y empieza con una sonrisa.",
-    "11-30": "MaÃ±ana damos el primer paso hacia este diciembre contigo.",
-    "12-01": "Hoy empieza una historia hecha de pequeÃ±as sorpresas.",
-    "12-02": "Esta melodÃ­a lleva escrito tu nombre.",
-    "12-03": "Tu recuerdo favorito tambiÃ©n puede ser una respuesta.",
+    "11-30": "Mañana damos el primer paso hacia este diciembre contigo.",
+    "12-01": "Hoy empieza una historia hecha de pequeñas sorpresas.",
+    "12-02": "Esta melodía lleva escrito tu nombre.",
+    "12-03": "Tu recuerdo favorito también puede ser una respuesta.",
     "12-04": "Una cita contigo siempre merece una velada especial.",
-    "12-05": "A veces una pista pequeÃ±a abre el mayor secreto.",
-    "12-06": "La noche ideal empieza con una pelÃ­cula pendiente.",
-    "12-07": "Mil razones no alcanzarÃ­an para explicar lo bonito de estar contigo.",
-    "12-08": "Mi voz tambiÃ©n puede viajar hasta tu Navidad.",
-    "12-09": "Cada lugar guarda una versiÃ³n distinta de nosotros.",
-    "12-10": "Hoy eliges una nueva forma de hacerte sonreÃ­r.",
+    "12-05": "A veces una pista pequeña abre el mayor secreto.",
+    "12-06": "La noche ideal empieza con una película pendiente.",
+    "12-07": "Mil razones no alcanzarían para explicar lo bonito de estar contigo.",
+    "12-08": "Mi voz también puede viajar hasta tu Navidad.",
+    "12-09": "Cada lugar guarda una versión distinta de nosotros.",
+    "12-10": "Hoy eliges una nueva forma de hacerte sonreír.",
     "12-11": "Las mejores preguntas tienen respuestas llenas de recuerdos.",
-    "12-12": "Una fotografÃ­a puede conservar este instante entero.",
-    "12-13": "El futuro comienza a verse bonito desde aquÃ­.",
-    "12-14": "Cinco aÃ±os pasan, pero quiero seguir eligiÃ©ndote.",
-    "12-15": "Hay deseos que solo cobran sentido cuando los soÃ±amos juntos.",
-    "12-16": "Tu sorpresa tiene un detalle que solo tÃº entenderÃ­as.",
+    "12-12": "Una fotografía puede conservar este instante entero.",
+    "12-13": "El futuro comienza a verse bonito desde aquí.",
+    "12-14": "Cinco años pasan, pero quiero seguir eligiéndote.",
+    "12-15": "Hay deseos que solo cobran sentido cuando los soñamos juntos.",
+    "12-16": "Tu sorpresa tiene un detalle que solo tú entenderías.",
     "12-17": "El aroma de una cena hecha con amor se queda para siempre.",
     "12-18": "A veces decidir juntos es la mejor aventura.",
     "12-19": "Esta carta guarda una parte grande de lo que siento.",
     "12-20": "Hay regalos que cuentan una historia propia.",
-    "12-21": "El invierno se vuelve cÃ¡lido cuando compartimos detalles.",
-    "12-22": "Lo prÃ¡ctico tambiÃ©n puede ser profundamente personal.",
-    "12-23": "Una caja pequeÃ±a puede guardar una vida entera de recuerdos.",
+    "12-21": "El invierno se vuelve cálido cuando compartimos detalles.",
+    "12-22": "Lo práctico también puede ser profundamente personal.",
+    "12-23": "Una caja pequeña puede guardar una vida entera de recuerdos.",
     "12-24": "Hoy no termina el calendario: empieza nuestro mejor regalo."
   };
 
   function getPhraseByDay(day) {
     if (day <= 0) {
-      return "La espera tambiÃ©n tiene su encanto.";
+      return "La espera también tiene su encanto.";
     }
 
     const date = new Date(ADVENT_CONFIG.year, ADVENT_CONFIG.monthIndex, day);
@@ -148,7 +148,7 @@
       return DATE_PHRASES[key];
     }
 
-    return "Cada dÃ­a contigo tiene su propia magia.";
+    return "Cada día contigo tiene su propia magia.";
   }
 
   function getDayState(day, unlockedDay, openedSet) {
@@ -175,5 +175,6 @@
     getDayState
   };
 })();
+
 
 
